@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Example: Personal Income Tax Return for 2024
+     Scenario: Employee with investments and mortgage -->
+<Pisemnost nazevSW="czech-tax-tools" verzeSW="0.1.0">
+  <DPFDP7 verzePis="01.01">
+
+    <!-- Declaration Header -->
+    <VetaD
+      rok="2024"
+      typ_dapdpf="B"
+      p_dan="A"
+    />
+
+    <!-- Personal Identification -->
+    <VetaP
+      dic="1234567890"
+      c_ufo="451"
+      c_pracufo="2000"
+      prijmeni="Novák"
+      jmeno="Jan"
+      titul=""
+      dat_nar="15.03.1985"
+      obc="CZ"
+      ulice="Hlavní"
+      c_pop="123"
+      c_orient=""
+      obec="Praha"
+      psc="11000"
+      stat="CZ"
+      email="jan.novak@example.com"
+      telefon="+420123456789"
+    />
+
+    <!-- Section 6: Employment Income -->
+    <VetaB
+      p_pr6="A"
+      pr6="720000"
+      pr6_poj="97200"
+      pr6_dan="86400"
+      pr6_sl="30840"
+    />
+
+    <!-- Section 7: Self-Employment - NOT APPLICABLE -->
+    <!-- <VetaC p_pr7="N" /> -->
+
+    <!-- Section 8: Capital Income (Investments) -->
+    <VetaD2
+      p_pr8="A"
+      pr8="150000"
+      pr8_vyd="100000"
+      pr8_zisk="50000"
+    />
+
+    <!-- Section 9: Rental Income - NOT APPLICABLE -->
+    <!-- <VetaE p_pr9="N" /> -->
+
+    <!-- Section 10: Other Income - NOT APPLICABLE -->
+    <!-- <VetaF p_pr10="N" /> -->
+
+    <!-- Tax-Free Deductions -->
+    <VetaNz
+      nz_urok="85000"
+      nz_penz="24000"
+      nz_ziv="0"
+      nz_dar="5000"
+      nz_celkem="114000"
+    />
+
+    <!-- Tax Credits -->
+    <VetaSl
+      sl_pop="30840"
+      sl_manz="0"
+      sl_stud="0"
+      sl_dite1="15204"
+      sl_dite2="0"
+      sl_dite3="0"
+      sl_inv="0"
+      sl_celkem="46044"
+    />
+
+    <!-- Tax Calculation -->
+    <!--
+      Employment income: 720,000
+      Investment income:  50,000
+      Gross income:      770,000
+      Deductions:       -114,000
+      Tax base:          656,000
+      Tax (15%):          98,400
+      Credits:           -46,044
+      Tax after credits:  52,356
+      Already paid:      -86,400
+      Overpayment:       -34,044 (refund)
+    -->
+    <VetaZd
+      zd="656000"
+      dan="98400"
+      sleva="46044"
+      dan_po_sleve="52356"
+      zaplaceno="86400"
+      doplatek="-34044"
+    />
+
+  </DPFDP7>
+</Pisemnost>

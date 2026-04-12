@@ -1,0 +1,9 @@
+# User data directory
+# Place your tax-related data files here:
+# - Broker statements
+# - Bank interest certificates
+# - Employer income certificates
+# - Pension/insurance statements
+# - Etc.
+#
+# These files are NOT tracked by git.

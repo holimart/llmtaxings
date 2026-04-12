@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Example: VAT Return for December 2024
+     Scenario: Standard VAT payer with domestic sales and purchases -->
+<Pisemnost nazevSW="czech-tax-tools" verzeSW="0.1.0">
+  <DPHDP3 verzePis="03.01">
+
+    <!-- Declaration Header -->
+    <VetaD
+      rok="2024"
+      mesic="12"
+      dapdph_forma="B"
+      typ_platce="P"
+    />
+
+    <!-- Taxpayer Identification -->
+    <VetaP
+      dic="12345678"
+      c_ufo="451"
+      typ_ds="P"
+      nazev="Example Company s.r.o."
+      ulice="Podnikatelská"
+      c_pop="456"
+      obec="Praha"
+      psc="14000"
+      email="vat@example.cz"
+      telefon="+420987654321"
+    />
+
+    <!-- Section I: Output VAT (Sales) -->
+    <Veta1
+      obrat23="500000"
+      dan23="105000"
+      obrat5="100000"
+      dan5="12000"
+      pln_rez_pren="0"
+      dan_rez_pren="0"
+      dan_pzb23="0"
+      dan_pzb5="0"
+      dan_dov23="0"
+      dan_dov5="0"
+      korekce_dan23="0"
+      korekce_dan5="0"
+    />
+
+    <!-- Section II: Supplies Outside CZ -->
+    <Veta2
+      pln_vyvoz="50000"
+      dod_zb="30000"
+      sluz_eu="20000"
+      sluz_mimo="10000"
+      tri_obchod="0"
+      pln_rez_pren_zak="0"
+      pln_ost="0"
+    />
+
+    <!-- Section III: Additional Data -->
+    <Veta3
+      pln_kr="0"
+      pl_osv="0"
+    />
+
+    <!-- Section IV: Input VAT (Purchases) -->
+    <Veta4
+      odp_tuz23_pln="42000"
+      odp_tuz5_pln="3600"
+      odp_tuz23_kr="0"
+      odp_tuz5_kr="0"
+      odp_pzb23="0"
+      odp_pzb5="0"
+      odp_rez_pren="0"
+      odp_dov23="5000"
+      odp_dov5="0"
+      odp_korek_pln="0"
+      odp_korek_kr="0"
+      koef=""
+    />
+
+    <!-- Section V: Special Regimes -->
+    <Veta5
+      rezim_cest="0"
+      rezim_poz="0"
+    />
+
+    <!-- Section VI: Summary -->
+    <!--
+      Output VAT:
+        Standard rate: 105,000
+        Reduced rate:   12,000
+        Total:         117,000
+
+      Input VAT:
+        Domestic 21%:   42,000
+        Domestic 12%:    3,600
+        Imports:         5,000
+        Total:          50,600
+
+      VAT to pay: 117,000 - 50,600 = 66,400 CZK
+    -->
+    <Veta6
+      dan_zocelk="117000"
+      odp_zocelk="50600"
+      dano="66400"
+      odp_narok=""
+    />
+
+  </DPHDP3>
+</Pisemnost>

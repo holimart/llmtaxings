@@ -1,0 +1,86 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# Type checking
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Linting
+.ruff_cache/
+
+# User data - DO NOT COMMIT
+data/*.pdf
+data/*.csv
+data/*.xlsx
+data/*.json
+data/*.xml
+data/*.yaml
+data/*.yml
+data/*.md
+!data/.gitkeep
+
+# Example cases - raw inputs
+examples-cases-data/
+
+*isdoc-invoice*.png
+
+# Sensitive files
+.env
+*.env
+.env.*
+secrets/
+credentials/
+
+# Tax-specific sensitive files
+*potvrzeni*.pdf
+*certificate*.pdf
+*vyuctovani*.pdf
+*prehled*.xml
+!templates/*.xml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# uv
+.uv/
+uv.lock
