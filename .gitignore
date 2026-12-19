@@ -84,3 +84,6 @@ Thumbs.db
 # uv
 .uv/
 uv.lock
+
+# Private personal matters (non-tax) - DO NOT COMMIT
+private/

@@ -64,6 +64,10 @@ typecheck:
 # Full check before commit
 check: lint typecheck test
 
+# Close a manual batch with the shared lifecycle checks.
+turn-end:
+    uv run langywrap turn-end .
+
 # Clean temporary files
 clean:
     rm -rf __pycache__ .pytest_cache .mypy_cache .ruff_cache
